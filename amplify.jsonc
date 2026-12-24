@@ -1,0 +1,13 @@
+{
+  // AWS Amplify Gen 3. The site is static, so it stays up even while the free plan's database sleeps.
+  "name": "even-keys",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  // PostgreSQL and the Data API. Tables and functions are in migrations/.
+  "backend": {
+    "database": { "maxBackendCapacityUnits": 1 }
+  }
+}
